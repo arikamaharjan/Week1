@@ -1,0 +1,109 @@
+/* Page Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F7F6D3;
+}
+
+/* Heading Section */
+.header {
+    background-color: #F39EB6;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+}
+
+.header h1 {
+    margin: 0;
+}
+
+.header p {
+    font-style: italic;
+}
+
+/* Content Section */
+.content {
+    padding: 20px;
+    background-color: white;
+    margin: 20px;
+    border-radius: 8px;
+}
+.sidebar{
+    padding: 20px;
+    background-color: white;
+    margin-left:500px;
+    border-radius: 8px;
+}
+/* Sidebar default styles */
+.sidebar {
+    width: 500px; /* width of sidebar */
+    height: 15px;
+    background-color: #cec5c5;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin: 30px;
+    border-radius: 6px;
+}
+
+.sidebar a:hover {
+    background-color: #bfb1b1;
+}
+.navbar {
+  list-style-type: none; /* removes the bullets */
+  padding: 0;            /* removes extra space on the left */
+  margin: 0;             /* removes extra space around the list */
+}
+.navbar li {
+  display: inline;   /* puts items in one line */
+  margin-right: 15px; /* space between items */
+}
+
+
+/* Responsive styles for smaller screens */
+@media screen and (max-width: 600px) {
+    .sidebar {
+        width: 50%;
+        flex-direction: row;  /* change links to horizontal */
+        justify-content: space-around;
+        padding: 10px 0;
+    }
+
+    .sidebar a {
+        padding: 10px 5px;
+    }
+}
+.h2,h1,h3{
+    text-align: center;
+}
+.content h2 {
+    color: #F39EB6;
+}
+.contact-heading {
+    text-align: center;
+}
+
+
+/* ===== Footer Section ===== */
+.footer {
+    clear: both;
+    background-color: #dfacbb;
+    text-align: center;
+    padding: 50px;
+    margin-top: 20px;
+}
+
+
+.footer p {
+    margin: 5px;
+    font-size: 15px;
+}
+.body{
+    background-image: url(https://cdn.britannica.com/35/222035-050-C68AD682/makeup-cosmetics.jpg);
+}
