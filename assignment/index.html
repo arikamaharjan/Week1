@@ -1,161 +1,162 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HISSI | Beauty Products</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Header -->
-    <header class="header">
-        <h1>HISSI</h1>
-        <p>Your only beauty advisor</p>
-    </header>
-    <!-- Search Bar -->
-    <div class="search-bar">
-        <input type="text" placeholder="Search products...">
-        <button>Search</button>
+<!-- Header -->
+<header class="header text-center">
+    <h1>HISSI</h1>
+    <p>Your only beauty advisor</p>
+</header>
+
+<!-- Search Bar -->
+<div class="container my-4">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="input-group search-bar">
+                <input type="text" class="form-control" placeholder="Search products...">
+                <button class="btn search-btn">Search</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg bg-light navbar-custom">
+    <div class="container justify-content-center">
+        <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link px-3" href="home.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="products.html">Products</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="Brands.html">Brands</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="aboutus.html">About Us</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+
+<!-- Main Content -->
+<div class="container my-5">
+
+    <!-- Intro -->
+    <section class="text-center mb-5">
+        <h2>Enhance Your Natural Beauty with the help of HISSI</h2>
+        <p>Discover high-quality skincare and makeup products<br>Made to bring out your natural glow.</p>
+    </section>
+
+    <!-- Skincare -->
+    <section>
+        <h2 class="text-center mb-4">Our Cosmetic Products</h2>
+        <h3 class="text-center mb-4">Skincare</h3>
+
+        <div class="row g-4">
+
+            <div class="col-lg-3 col-md-6 col-12">
+                <div class="card product-card p-3 text-center">
+                    <a href="faceserum.html">
+                        <img src="https://m.media-amazon.com/images/I/61SrdNgO1zL._SX385_.jpg" class="img-fluid">
+                    </a>
+                    <h6 class="mt-3">Face Serum</h6>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-12">
+                <div class="card product-card p-3 text-center">
+                    <a href="moisturizer.html">
+                        <img src="https://m.media-amazon.com/images/I/51iZtVMFvML._SX425_.jpg" class="img-fluid">
+                    </a>
+                    <h6 class="mt-3">Moisturizer</h6>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-12">
+                <div class="card product-card p-3 text-center">
+                    <a href="sunscreen.html">
+                        <img src="https://roundlab.com/cdn/shop/files/Birch_Juice_Moisturizing_Sunscreen_UVLock_SPF_45_Broad_Spectrum_Round_Lab_2_d7287011-9c6c-4326-b273-9b3382c7acad.png?v=1747958301" class="img-fluid">
+                    </a>
+                    <h6 class="mt-3">Sunscreen</h6>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-12">
+                <div class="card product-card p-3 text-center">
+                    <a href="sheetmask.html">
+                        <img src="https://atelierbeautylb.com/cdn/shop/files/medicube-pdrn-5-493179.webp?v=1752088881&width=1946" class="img-fluid">
+                    </a>
+                    <h6 class="mt-3">Sheet Mask</h6>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Makeup -->
+    <section class="mt-5">
+        <h2 class="text-center mb-4">Makeup</h2>
+        <div class="row g-4">
+
+            <div class="col-lg-3 col-md-6 col-12">
+                <div class="card product-card p-3 text-center">
+                    <a href="lipstick.html">
+                        <img src="https://cdn.grofers.com/da/cms-assets/cms/product/47832b83-8b52-42fa-b539-a55e81da00f6.png" class="img-fluid">
+                    </a>
+                    <h6 class="mt-3">Lipstick</h6>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-12">
+                <div class="card product-card p-3 text-center">
+                    <a href="Foundation.html">
+                        <img src="https://www.bobbibrown.co.uk/media/export/cms/products/responsive/bb_sku_EW7121_1x1_0.png?width=1200&height=1200" class="img-fluid">
+                    </a>
+                    <h6 class="mt-3">Foundation</h6>
+                </div>
+            </div>
+             <div class="col-lg-3 col-md-6 col-12">
+                <div class="card product-card p-3 text-center">
+                    <a href="settingspray.html">
+                        <img src="https://obsessioncosmetics.com/wp-content/uploads/2025/12/61n10tvOkL._SL1500_.jpg" class="img-fluid">
+                    </a>
+                    <h6 class="mt-3">setting spray</h6>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ✅ View All Button -->
+    <div class="text-center my-5">
+        <a href="pagination.html" class="btn view-all-btn px-4 py-2">
+            View All
+        </a>
     </div>
 
-    <!-- Sidebar / Navigation -->
-    <nav class="sidebar">
-        <ul class="navbar">
-            <li><a href="#">Home</a></li>
-            <li><a href="#">Products</a></li>
-            <li><a href="#">Brands</a></li>
-            <li><a href="#">About Us</a></li>
-            <li><a href="#">Contact</a></li>
-        </ul>
-    </nav>
+</div>
 
-    <!-- Main Content -->
-    <main class="content">
+<!-- Footer -->
+<footer class="footer text-center">
+    <h2>Contact Us</h2>
+    <p>Email: support@glowcosbeauty.com</p>
+    <p>Phone: +977-XXXXXXXXX</p>
+    <p>Follow us on <a href="#">Instagram</a></p>
+</footer>
 
-        <!-- Intro Section -->
-        <section>
-            <h2>Enhance Your Natural Beauty with the help of HISSI</h2>
-            <p>Discover high-quality skincare and makeup products <br>Made to bring out your natural glow.</p>
-        </section>
-        <hr>
-
-        <!-- Skincare Products -->
-        <section>
-            <h2>Our Cosmetic Products</h2>
-            <h3>Skincare</h3>
-            <div class="product-grid">
-                <figure>
-                    <a href="faceserum.html">
-                        <img src="https://m.media-amazon.com/images/I/61SrdNgO1zL._SX385_.jpg" alt="Face Serum">
-                    </a>
-                    <figcaption>Face Serum</figcaption>
-                </figure>
-                <figure>
-                    <a href="moisturizer.html">
-                        <img src="https://m.media-amazon.com/images/I/51iZtVMFvML._SX425_.jpg" alt="Moisturizer">
-                    </a>
-                    <figcaption>Moisturizer</figcaption>
-                </figure>
-                <figure>
-                    <a href="sunscreen.html">
-                        <img src="https://roundlab.com/cdn/shop/files/Birch_Juice_Moisturizing_Sunscreen_UVLock_SPF_45_Broad_Spectrum_Round_Lab_2_d7287011-9c6c-4326-b273-9b3382c7acad.png?v=1747958301"
-                            alt="Sunscreen">
-                    </a>
-                    <figcaption>Sunscreen</figcaption>
-                </figure>
-                <figure>
-                    <a href="sheetmask.html">
-                        <img src="https://atelierbeautylb.com/cdn/shop/files/medicube-pdrn-5-493179.webp?v=1752088881&width=1946"
-                            alt="Sheet Mask">
-                    </a>
-                    <figcaption>Sheet Mask</figcaption>
-                </figure>
-                <figure>
-                    <a href="toner.html">
-                        <img src="https://tse3.mm.bing.net/th/id/OIP.ApWWDRwv7mRIkbpa-aD-3wHaJQ?w=1000&h=1250&rs=1&pid=ImgDetMain&o=7&rm=3"
-                            alt="Toner">
-                    </a>
-                    <figcaption>Toner</figcaption>
-                </figure>
-            </div>
-        </section>
-
-        <!-- Makeup Products -->
-        <section>
-            <hr>
-            <h2>Makeup</h2>
-            <div class="product-grid">
-                <figure>
-                    <a href="lipstick.html">
-                        <img src="https://cdn.grofers.com/da/cms-assets/cms/product/47832b83-8b52-42fa-b539-a55e81da00f6.png"
-                            alt="Lipstick">
-                    </a>
-                    <figcaption>Lipstick</figcaption>
-                </figure>
-                <figure>
-                    <a href="Foundation.html">
-                        <img src="https://www.bobbibrown.co.uk/media/export/cms/products/responsive/bb_sku_EW7121_1x1_0.png?width=1200&height=1200"
-                            alt="Foundation">
-                    </a>
-                    <figcaption>Foundation</figcaption>
-                </figure>
-                <figure>
-                    <a href="mascara.html">
-                        <img src="https://www.stilacosmetics.com/cdn/shop/files/240706_Stila_Huge_Mascara_with_Shadow.jpg?v=1724446806&width=1500"
-                            alt="Mascara">
-                    </a>
-                    <figcaption>Mascara</figcaption>
-                </figure>
-                <figure>
-                    <a href="primer.html">
-                        <img src="https://obsessioncosmetics.com/wp-content/uploads/2024/04/82846_OpenA_R.jpg"
-                            alt="Primer">
-                    </a>
-                    <figcaption>Primer</figcaption>
-                </figure>
-                <figure>
-                    <a href="settingspray.html">
-                        <img src="https://obsessioncosmetics.com/wp-content/uploads/2025/12/61n10tvOkL._SL1500_.jpg"
-                            alt="Setting Spray">
-                    </a>
-                    <figcaption>Setting Spray</figcaption>
-                </figure>
-                <figure>
-                    <a href="fragnance.html">
-                        <img src="https://www.lookfantastic.ie/images?url=https://static.thcdn.com/productimg/original/12044923-1935010687907920.jpg&format=webp&auto=avif&width=1200&height=1200&fit=cover"
-                            alt="Fragrance">
-                    </a>
-                    <figcaption>Fragrance</figcaption>
-                </figure>
-            </div>
-        </section>
-        <hr>
-
-        <!-- About Section -->
-        <section>
-            <h2>About HISSI</h2>
-            <p>
-                GlowCos Beauty is a cosmetic brand focused on delivering safe, effective,
-                and cruelty-free beauty products. Our products are dermatologically tested
-                and suitable for all skin types.
-            </p>
-        </section>
-
-        <!-- Contact / Footer -->
-        <section>
-            <h2 class="contact-heading">Contact Us</h2>
-            <footer class="footer">
-                <p>Email: support@glowcosbeauty.com</p>
-                <p>Phone: +977-XXXXXXXXX</p>
-                <p>Follow us on <a href="https://www.instagram.com" target="_blank">Instagram</a></p>
-            </footer>
-        </section>
-
-    </main>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
-
 </html>
