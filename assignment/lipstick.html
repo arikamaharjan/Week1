@@ -1,23 +1,224 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>lipstick</title>
-</head>
-<body style ="background-color:#F7F6D3;">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <a href="index.html">Back</a>
-    <h2>Lipstick</h2>
-    <img src="https://cdn.grofers.com/da/cms-assets/cms/product/47832b83-8b52-42fa-b539-a55e81da00f6.png" height="200px" width="200px">
-    <img src="https://www.maybelline.com/-/media/project/loreal/brand-sites/mny/americas/us/lips-makeup/lip-color/super-stay-matte-ink-liquid-lipstick/update-may-2025/atf/1-atf-common/7_mny-lip-super-stay-matte-ink-atf-shade_guide_us_mnycom.jpg?rev=50c1196794674b99a0021a153797083c&cx=0&cy=0&cw=1500&ch=1500&hash=7D3F9745F2CD19D2A97AB8CFCE632104" height="200px" width="200px">
-    <img src="https://5.imimg.com/data5/SELLER/Default/2021/8/MW/OF/FY/57734037/709de696902395771685-9-500x500.jpg" height="200px" width="200px">
-    <img src="https://www.maybelline.com/-/media/project/loreal/brand-sites/mny/americas/us/lips-makeup/lipstick/listing-pages/matte-lipstick/product_laydown_matte_ink_pinks_8_dmi_image_na_no-cta_800x800.jpg?rev=-1&cx=0.5&cy=0.16&cw=800&ch=800&hash=CC21BBFA40BA377BB0E505B8D82EF4D8" height="200px" width="200px">
-    <p>It adds the color to the lips and makes them look beautiful.</p>
-    <p>Red Lipstick</p>
-    <p>Price: Rs.3000</p>
-    <p>Quantity: 1</p>
-    <p>Total: Rs. 3000</p>
-    <button>Buy Now</button>
+<title>Lipsticks | HISSI</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* Background */
+body{
+font-family:'Montserrat', sans-serif;
+background:
+linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.9)),
+url('https://cdn.britannica.com/35/222035-050-C68AD682/makeup-cosmetics.jpg');
+background-size: cover;
+}
+
+/* Header */
+.header{
+background: linear-gradient(135deg,#f8a5c2,#fbc2d4,#fad0c4);
+padding:60px 20px;
+text-align:center;
+color:white;
+box-shadow:0 4px 20px rgba(0,0,0,0.1);
+}
+
+.header h1{
+font-family:'Playfair Display', serif;
+font-size:3rem;
+letter-spacing:2px;
+}
+
+.header p{
+font-style:italic;
+opacity:0.9;
+}
+
+/* Section title */
+.section-title{
+text-align:center;
+margin:50px 0 30px;
+font-family:'Playfair Display', serif;
+color:#e84393;
+}
+
+/* Cards */
+.product-card{
+border:none;
+border-radius:20px;
+background:white;
+box-shadow:0 8px 25px rgba(0,0,0,0.08);
+transition:all 0.3s ease;
+padding:20px;
+}
+
+.product-card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* Images */
+.product-card img{
+height:240px;
+object-fit:cover;
+border-radius:15px;
+}
+
+/* Product title */
+.product-title{
+font-weight:600;
+margin-top:15px;
+color:#333;
+}
+
+/* Price */
+.price{
+color:#e84393;
+font-weight:bold;
+}
+
+/* Quantity */
+.qty{
+width:80px;
+margin:auto;
+border-radius:20px;
+text-align:center;
+}
+
+/* Button */
+.btn-cart{
+background:linear-gradient(45deg,#f78fb3,#f368e0);
+border:none;
+color:white;
+border-radius:25px;
+padding:8px 20px;
+font-weight:600;
+transition:0.3s;
+}
+
+.btn-cart:hover{
+background:linear-gradient(45deg,#e84393,#c44569);
+transform:scale(1.05);
+}
+
+/* Back button */
+.back-btn{
+margin-top:20px;
+border-radius:25px;
+}
+
+/* Footer */
+.footer{
+margin-top:50px;
+background:linear-gradient(135deg,#f8a5c2,#fad0c4);
+color:white;
+padding:20px;
+text-align:center;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<div class="header">
+<h1>HISSI</h1>
+<p>Your only beauty advisor</p>
+</div>
+
+<div class="container">
+
+<a href="index.html" class="btn btn-cart back-btn">← Back to Home</a>
+
+<h2 class="section-title">Our Premium Lipsticks</h2>
+
+<div class="row g-4">
+
+<!-- Lipstick 1 -->
+<div class="col-lg-3 col-md-6">
+<div class="product-card text-center">
+
+<img src="https://img01.ztat.net/article/spp-media-p1/9ab3f742a02547edbb6755cf42444a72/270f914204c8422a8eead2464d2c75ce.jpg?imwidth=1800&filter=packshot" class="img-fluid">
+
+<h5 class="product-title">MAC Matte Lipstick</h5>
+<p>Highly pigmented lipstick with smooth matte finish.</p>
+<p class="price">Rs. 4200</p>
+
+<input type="number" value="1" min="1" class="form-control qty mb-2">
+
+<button class="btn btn-cart">Add to Cart</button>
+
+</div>
+</div>
+
+<!-- Lipstick 2 -->
+<div class="col-lg-3 col-md-6">
+<div class="product-card text-center">
+
+<img src="https://obsessioncosmetics.com/wp-content/uploads/2024/04/givememocha1-1.webp" class="img-fluid">
+
+<h5 class="product-title">Wet n Wild Give Me Mocha</h5>
+<p>Soft matte lipstick with rich mocha nude shade.</p>
+<p class="price">Rs. 1200</p>
+
+<input type="number" value="1" min="1" class="form-control qty mb-2">
+
+<button class="btn btn-cart">Add to Cart</button>
+
+</div>
+</div>
+
+<!-- Lipstick 3 -->
+<div class="col-lg-3 col-md-6">
+<div class="product-card text-center">
+
+<img src="https://images-cdn.ubuy.co.id/652225f91b091c3fae2baf97-charlotte-tilbury-matte-revolution.jpg" class="img-fluid">
+
+<h5 class="product-title">Charlotte Tilbury Pillow Talk</h5>
+<p>Iconic nude pink lipstick with luxurious matte finish.</p>
+<p class="price">Rs. 5200</p>
+
+<input type="number" value="1" min="1" class="form-control qty mb-2">
+
+<button class="btn btn-cart">Add to Cart</button>
+
+</div>
+</div>
+
+<!-- Lipstick 4 -->
+<div class="col-lg-3 col-md-6">
+<div class="product-card text-center">
+
+<img src="https://www.narscosmetics.com.hk/dw/image/v2/BCSK_PRD/on/demandware.static/-/Sites-itemmaster_NARS/default/dw29b42ccb/products/images/ExplicitLipstick/194251137865_1.jpg?sw=856&sh=750&sm=fit" class="img-fluid">
+
+<h5 class="product-title">NARS Lipstick</h5>
+<p>Bold, creamy lipstick with long-lasting rich color.</p>
+<p class="price">Rs. 4800</p>
+
+<input type="number" value="1" min="1" class="form-control qty mb-2">
+
+<button class="btn btn-cart">Add to Cart</button>
+
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+© 2026 HISSI Beauty
+</div>
+
 </body>
 </html>

@@ -1,23 +1,280 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Foundation</title>
-</head>
-<body style ="background-color:#F7F6D3;">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <a href="index.html">Back</a>
-    <h2>Foundation</h2>
-    <img src="https://www.bobbibrown.co.uk/media/export/cms/products/responsive/bb_sku_EW7121_1x1_0.png?width=1200&height=1200" height="200px" width="200px">
-    <img src="https://www.makeupbymario.com/cdn/shop/files/MBM_Foundation_Product_PDP_capoff_0142_WithBottle_3W_f9f94c3b-e726-4fa4-8e2d-f3b83fed1ec9.jpg?crop=center&height=480&v=1720549222&width=480" height="200px" width="200px">
-    <img src="https://bonjournp.com/wp-content/uploads/2025/04/Estee-Lauder-Double-Wear-Stay-in-Place-Makeup-Long-Wearing-Foundation-3W1-30ml-768x768.jpg" height="200px" width="200px">
-    <img src="https://images.ctfassets.net/wlke2cbybljx/62Vz8sKF0qQk9MpNNWPFNi/e23c51d5ae2ec045a89cc6bda6df7b3a/Labelled_Swatch_Copy.jpg?q=80&w=660&h=660&fit=fill&bg=&fm=jpg" height="200px" width="200px">
-    <p>It even outs the skin tone and provides the smooth base for the rest of the makeup.</p>
-    <p> Foundation</p>
-    <p>Price: Rs.3000</p>
-    <p>Quantity: 1</p>
-    <p>Total: Rs. 3000</p>
-    <button>Buy Now</button>
+<title>Foundations | HISSI</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* Background */
+body{
+font-family:'Montserrat', sans-serif;
+background:
+linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.9)),
+url('https://cdn.britannica.com/35/222035-050-C68AD682/makeup-cosmetics.jpg');
+background-size: cover;
+}
+
+/* Header */
+.header{
+background: linear-gradient(135deg,#f8a5c2,#fbc2d4,#fad0c4);
+padding:60px 20px;
+text-align:center;
+color:white;
+box-shadow:0 4px 20px rgba(0,0,0,0.1);
+}
+
+.header h1{
+font-family:'Playfair Display', serif;
+font-size:3rem;
+}
+
+/* Section title */
+.section-title{
+text-align:center;
+margin:50px 0 30px;
+font-family:'Playfair Display', serif;
+color:#e84393;
+}
+
+/* Cards */
+.product-card{
+border:none;
+border-radius:20px;
+background:white;
+box-shadow:0 8px 25px rgba(0,0,0,0.08);
+transition:0.3s;
+padding:20px;
+}
+
+.product-card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* Images */
+.product-card img{
+height:240px;
+object-fit:cover;
+border-radius:15px;
+}
+
+/* Price */
+.price{
+color:#e84393;
+font-weight:bold;
+}
+
+/* Inputs */
+.qty{
+width:80px;
+margin:auto;
+border-radius:20px;
+text-align:center;
+}
+
+select{
+border-radius:20px;
+}
+
+/* Button */
+.btn-cart{
+background:linear-gradient(45deg,#f78fb3,#f368e0);
+border:none;
+color:white;
+border-radius:25px;
+padding:8px 20px;
+font-weight:600;
+}
+
+.btn-cart:hover{
+background:linear-gradient(45deg,#e84393,#c44569);
+}
+
+/* Footer */
+.footer{
+margin-top:50px;
+background:linear-gradient(135deg,#f8a5c2,#fad0c4);
+color:white;
+padding:20px;
+text-align:center;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<div class="header">
+<h1>HISSI</h1>
+<p>Your only beauty advisor</p>
+</div>
+
+<div class="container">
+
+<a href="index.html" class="btn btn-cart mt-3">← Back to Home</a>
+
+<h2 class="section-title">Our Premium Foundations</h2>
+
+<div class="row g-4">
+
+<!-- MAC Foundation -->
+<div class="col-lg-3 col-md-6">
+<div class="product-card text-center">
+
+<img src="https://cdn.dotpe.in/longtail/store-items/6124345/kiog3EQl.webp" class="img-fluid">
+
+<h5>MAC Studio Fix Foundation</h5>
+<p>Professional full coverage foundation with natural matte finish.</p>
+<p class="price">Rs. 5200</p>
+
+<input type="number" value="1" min="1" class="form-control qty mb-2">
+
+<select class="form-select mb-2">
+<option>Select Shade</option>
+
+<optgroup label="Fair">
+<option>NC5</option><option>NW5</option>
+<option>NC10</option><option>NW10</option>
+<option>NC13</option><option>NW13</option>
+<option>NC15</option><option>NW15</option>
+</optgroup>
+
+<optgroup label="Light-Medium">
+<option>NC20</option><option>NW20</option>
+<option>NC25</option><option>NW22</option>
+<option>NC30</option><option>NW25</option>
+<option>NC35</option><option>NW30</option>
+</optgroup>
+
+<ी>
+
+<optgroup label="Medium-Deep">
+<option>NC37</option><option>NC40</option>
+<option>NW35</option><option>NC42</option>
+<option>NW40</option><option>NC44</option>
+<option>NW43</option><option>NC45</option>
+</optgroup>
+
+<optgroup label="Deep-Rich">
+<option>NC50</option><option>NW45</option>
+<option>NC55</option><option>NW50</option>
+<option>NC60</option><option>NW55</option>
+<option>NC65</option><option>NW60</option>
+</optgroup>
+
+</select>
+
+<button class="btn btn-cart">Add to Cart</button>
+
+</div>
+</div>
+
+
+<!-- NARS Foundation -->
+<div class="col-lg-3 col-md-6">
+<div class="product-card text-center">
+
+<img src="https://static.wixstatic.com/media/e99211_144f540ceffb48a7809b7007ac96eccf~mv2.jpg" class="img-fluid">
+
+<h5>NARS Natural Radiant Foundation</h5>
+<p>Lightweight, radiant finish foundation with buildable coverage.</p>
+<p class="price">Rs. 5800</p>
+
+<input type="number" value="1" min="1" class="form-control qty mb-2">
+
+<select class="form-select mb-2">
+<option>Select Shade</option>
+<option>Punjab (warm)</option>
+<option>Patagonia (neutral)</option>
+<option>Vallauris (cool)</option>
+<option>Santa Fe (neutral)</option>
+<option>Stromboli (warm/olive)</option>
+</select>
+
+<button class="btn btn-cart">Add to Cart</button>
+
+</div>
+</div>
+
+
+<!-- Huda Beauty Foundation -->
+<div class="col-lg-3 col-md-6">
+<div class="product-card text-center">
+
+<img src="https://media.stylist.co.uk/app/uploads/2021/01/26125806/huda-beauty-fauxfilter-luminous-matte-liquid-foundation-review-1120x1120.png" class="img-fluid">
+
+<h5>Huda Beauty Faux Filter</h5>
+<p>Full coverage foundation with flawless smooth finish.</p>
+<p class="price">Rs. 6000</p>
+
+<input type="number" value="1" min="1" class="form-control qty mb-2">
+
+<select class="form-select mb-2">
+<option>Select Shade</option>
+<option>Latte (300N)</option>
+<option>Amaretti (310G)</option>
+<option>Shortcake (315B)</option>
+<option>Tres Leches (320G)</option>
+<option>Butter Pecan (330N)</option>
+<option>Baklava (340G)</option>
+<option>Dulce De Leche (350G)</option>
+</select>
+
+<button class="btn btn-cart">Add to Cart</button>
+
+</div>
+</div>
+
+
+<!-- Maybelline Foundation -->
+<div class="col-lg-3 col-md-6">
+<div class="product-card text-center">
+
+<img src="https://obsessioncosmetics.com/wp-content/uploads/2024/04/23121127-3.jpg" class="img-fluid">
+
+<h5>Maybelline Super Stay Foundation</h5>
+<p>Long-lasting foundation with full coverage and matte finish.</p>
+<p class="price">Rs. 1800</p>
+
+<input type="number" value="1" min="1" class="form-control qty mb-2">
+
+<select class="form-select mb-2">
+<option>Select Shade</option>
+<option>Fair Porcelain</option>
+<option>Fair Ivory</option>
+<option>Porcelain</option>
+<option>Natural Ivory</option>
+<option>Ivory (Shade 10)</option>
+<option>Light Beige (Shade 05)</option>
+<option>Classic Ivory (Shade 120)</option>
+<option>Nude Beige (Shade 21)</option>
+<option>Buff Beige (Shade 130)</option>
+<option>Sand Beige (Shade 127)</option>
+<option>Warm Nude (Shade 128)</option>
+<option>Natural Beige (Shade 220)</option>
+</select>
+
+<button class="btn btn-cart">Add to Cart</button>
+
+</div>
+</div>
+
+</div>
+</div>
+
+<div class="footer">
+© 2026 HISSI Beauty
+</div>
+
 </body>
 </html>

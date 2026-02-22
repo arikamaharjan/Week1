@@ -1,22 +1,200 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>fragnance</title>
-</head>
-<body style ="background-color:#F7F6D3;">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fragrances | HISSI</title>
 
-    <a href="index.html">Back</a>
-    <h2>fragnance</h2>
-    <img src="https://www.lookfantastic.ie/images?url=https://static.thcdn.com/productimg/original/12044923-1935010687907920.jpg&format=webp&auto=avif&width=1200&height=1200&fit=cover" height="200px" width="200px">
-    <img src="https://nacosofficial.com/cdn/shop/files/THPHyj93Pj-000000000493111532_1.png?v=1743479062&width=1946" height="200px" width="200px">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTERW4uiNZJtfYb6YSVGeEJJyAXrMg2agwuOw&s" height="200px" width="200px">
-    <p>Everyday good smell of fragnance</p>
-    <p> fragnance</p>
-    <p>Price: Rs.18000</p>
-    <p>Quantity: 1</p>
-    <p>Total: Rs. 18000</p>
-    <button>Buy Now</button>
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+/* Background */
+body{
+font-family:'Montserrat', sans-serif;
+background: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.9)),
+url('https://cdn.britannica.com/35/222035-050-C68AD682/makeup-cosmetics.jpg');
+background-size: cover;
+}
+
+/* Header */
+.header{
+background: linear-gradient(135deg,#f8a5c2,#fbc2d4,#fad0c4);
+padding:60px 20px;
+text-align:center;
+color:white;
+box-shadow:0 4px 20px rgba(0,0,0,0.1);
+}
+
+.header h1{
+font-family:'Playfair Display', serif;
+font-size:3rem;
+letter-spacing:2px;
+}
+
+.header p{
+font-style:italic;
+opacity:0.9;
+}
+
+/* Section title */
+.section-title{
+text-align:center;
+margin:50px 0 30px;
+font-family:'Playfair Display', serif;
+color:#e84393;
+}
+
+/* Cards */
+.product-card{
+border:none;
+border-radius:20px;
+background:white;
+box-shadow:0 8px 25px rgba(0,0,0,0.08);
+transition:all 0.3s ease;
+padding:20px;
+}
+
+.product-card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* Images */
+.product-card img{
+height:240px;
+object-fit:cover;
+border-radius:15px;
+}
+
+/* Product title */
+.product-title{
+font-weight:600;
+margin-top:15px;
+color:#333;
+}
+
+/* Price */
+.price{
+color:#e84393;
+font-weight:bold;
+}
+
+/* Quantity */
+.qty{
+width:80px;
+margin:auto;
+border-radius:20px;
+text-align:center;
+}
+
+/* Button */
+.btn-cart{
+background:linear-gradient(45deg,#f78fb3,#f368e0);
+border:none;
+color:white;
+border-radius:25px;
+padding:8px 20px;
+font-weight:600;
+transition:0.3s;
+}
+
+.btn-cart:hover{
+background:linear-gradient(45deg,#e84393,#c44569);
+transform:scale(1.05);
+}
+
+/* Back button */
+.back-btn{
+margin-top:20px;
+border-radius:25px;
+}
+
+/* Footer */
+.footer{
+margin-top:50px;
+background:linear-gradient(135deg,#f8a5c2,#fad0c4);
+color:white;
+padding:20px;
+text-align:center;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+<h1>HISSI</h1>
+<p>Your only beauty advisor</p>
+</div>
+
+<div class="container">
+
+<a href="index.html" class="btn btn-cart back-btn">← Back to Home</a>
+
+<h2 class="section-title">Our Premium Fragrances</h2>
+
+<div class="row g-4">
+
+<!-- Fragrance 1 -->
+<div class="col-lg-4 col-md-6">
+<div class="product-card text-center">
+
+<img src="https://i5.walmartimages.com/seo/Burberry-Her-Eau-De-Parfum-Natural-Spray-Vaporisateur-3-3-oz_99ba7195-9940-4893-a462-5f1c8a6903f2.81f40ca4fabd91e102d8318caed45db7.jpeg" class="img-fluid">
+
+<h5 class="product-title">Burberry Her</h5>
+<p>Fruity and floral fragrance, perfect for everyday wear.</p>
+<p class="price">Rs. 18000</p>
+
+<input type="number" value="1" min="1" class="form-control qty mb-2">
+<button class="btn btn-cart">Add to Cart</button>
+
+</div>
+</div>
+
+<!-- Fragrance 2 -->
+<div class="col-lg-4 col-md-6">
+<div class="product-card text-center">
+
+<img src="https://i5.walmartimages.com/seo/COCO-MADEMOISELLE-by-Chanel-Eau-De-Parfum-Spray-3-4-oz-100-ml-Women_4a097774-2ecd-419f-9a5c-a770698c4152.5b9f009d453cb931a022aaea2b6cce9d.jpeg" class="img-fluid">
+
+<h5 class="product-title">Chanel Coco Mademoiselle</h5>
+<p>Elegant and fresh scent for every occasion.</p>
+<p class="price">Rs. 22000</p>
+
+<input type="number" value="1" min="1" class="form-control qty mb-2">
+<button class="btn btn-cart">Add to Cart</button>
+
+</div>
+</div>
+
+<!-- Fragrance 3 -->
+<div class="col-lg-4 col-md-6">
+<div class="product-card text-center">
+
+<img src="https://solehex.com/wp-content/uploads/2026/01/IMG_5584.webp" class="img-fluid">
+
+<h5 class="product-title">Dior J'adore</h5>
+<p>Luxurious floral fragrance that enhances elegance.</p>
+<p class="price">Rs. 25000</p>
+
+<input type="number" value="1" min="1" class="form-control qty mb-2">
+<button class="btn btn-cart">Add to Cart</button>
+
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+© 2026 HISSI Beauty
+</div>
+
 </body>
 </html>

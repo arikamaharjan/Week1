@@ -1,21 +1,195 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>sheetmask</title>
-</head>
-<body style ="background-color:#F7F6D3;">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sheet Masks | HISSI</title>
 
-    <a href="index.html">Back</a>
-    <h2>Sheetmask</h2>
-    <img src="https://fiftyshadesofsnail.com/wp-content/uploads/2015/03/innisfree-missha-and-tfs-mask-collection.jpg" height="200px" width="200px">
-    <p>It makes the skin look healthy</p>
-    <p>Sheetmask</p>
-    <p>Price: Rs.100</p>
-    <p>Quantity: 1</p>
-    <p>Total: Rs. 100</p>
-    <button>Buy Now</button>
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+    font-family:'Montserrat', sans-serif;
+    background: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.9)),
+    url('https://cdn.britannica.com/35/222035-050-C68AD682/makeup-cosmetics.jpg');
+    background-size: cover;
+}
+
+/* Header */
+.header{
+    background: linear-gradient(135deg,#f8a5c2,#fbc2d4,#fad0c4);
+    padding:60px;
+    text-align:center;
+    color:white;
+}
+
+.header h1{
+    font-family:'Playfair Display', serif;
+    font-size:3rem;
+}
+
+/* Section title */
+.section-title{
+    text-align:center;
+    margin:50px 0 30px;
+    color:#e84393;
+    font-family:'Playfair Display', serif;
+}
+
+/* Cards */
+.product-card{
+    background:white;
+    border-radius:20px;
+    padding:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,0,0,0.2);
+}
+
+.product-card img{
+    height:230px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+/* Price */
+.price{
+    color:#e84393;
+    font-weight:bold;
+}
+
+/* Button */
+.btn-cart{
+    background:linear-gradient(45deg,#f78fb3,#f368e0);
+    border:none;
+    color:white;
+    border-radius:25px;
+    font-weight:600;
+}
+
+.btn-cart:hover{
+    background:linear-gradient(45deg,#e84393,#c44569);
+}
+
+/* Quantity */
+.qty{
+    width:80px;
+    margin:auto;
+    text-align:center;
+    border-radius:20px;
+}
+
+/* Footer */
+.footer{
+    margin-top:50px;
+    background:linear-gradient(135deg,#f8a5c2,#fad0c4);
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+/* Back Button */
+.back-btn{
+    margin:20px 0;
+}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+<h1>HISSI</h1>
+<p>Your only beauty advisor</p>
+</div>
+
+<div class="container">
+
+<!-- Back to Home -->
+<a href="index.html" class="btn btn-cart back-btn">← Back to Home</a>
+
+<h2 class="section-title">Sheet Masks Collection</h2>
+
+<div class="row g-4">
+
+<!-- Anua Peach Sheet Mask -->
+<div class="col-lg-4 col-md-6">
+<div class="product-card text-center">
+
+<img src="https://www.shopmissa.com/cdn/shop/files/Anua_Peach-Niacin-Sheet-Mask-6_2048x.jpg?v=1750944187">
+
+<h5 class="mt-3">Anua Peach Niacin Mask</h5>
+<p>Brightens skin and improves glow using peach extract and niacinamide.</p>
+<p class="price">Rs. 450</p>
+
+<input type="number" value="1" min="1" class="form-control qty mb-2">
+<button class="btn btn-cart">Add to Cart</button>
+
+</div>
+</div>
+
+<!-- Anua Heartleaf Mask -->
+<div class="col-lg-4 col-md-6">
+<div class="product-card text-center">
+
+<img src="https://anua.com/cdn/shop/files/anua-us-sheet-mask-4ea-heartleaf-70-soothing-collagen-mask-1161173344.png?v=1746614023&width=2048">
+
+<h5 class="mt-3">Anua Heartleaf Mask</h5>
+<p>Soothes irritation, calms acne-prone skin, and strengthens barrier.</p>
+<p class="price">Rs. 500</p>
+
+<input type="number" value="1" min="1" class="form-control qty mb-2">
+<button class="btn btn-cart">Add to Cart</button>
+
+</div>
+</div>
+
+<!-- Medicube Collagen Mask -->
+<div class="col-lg-4 col-md-6">
+<div class="product-card text-center">
+
+<img src="https://maison19.com/cdn/shop/files/medicube-sheet-mask-default-title-medicube-collagen-lifting-mask-27g-59777336508750.jpg?v=1743768014&width=1500">
+
+<h5 class="mt-3">Medicube Collagen Mask</h5>
+<p>Improves elasticity, lifts skin, and provides anti-aging benefits.</p>
+<p class="price">Rs. 650</p>
+
+<input type="number" value="1" min="1" class="form-control qty mb-2">
+<button class="btn btn-cart">Add to Cart</button>
+
+</div>
+</div>
+
+<!-- COSRX Snail Mask -->
+<div class="col-lg-4 col-md-6">
+<div class="product-card text-center">
+
+<img src="https://maxesfit.ae/wp-content/uploads/2025/05/cosrx-advanced-snail-mucin-glass-glow-hydrogel-mask-16008.jpg">
+
+<h5 class="mt-3">COSRX Snail Glow Mask</h5>
+<p>Deep hydration and glowing skin using snail mucin essence.</p>
+<p class="price">Rs. 700</p>
+
+<input type="number" value="1" min="1" class="form-control qty mb-2">
+<button class="btn btn-cart">Add to Cart</button>
+
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+© 2026 HISSI Beauty
+</div>
 
 </body>
 </html>
